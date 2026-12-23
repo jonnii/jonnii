@@ -1,4 +1,4 @@
-FROM golang:1.25-alpine3.21 AS builder
+FROM golang:1.27-alpine3.25 AS builder
 
 WORKDIR /app
 
@@ -16,7 +16,7 @@ COPY . .
 RUN CGO_ENABLED=0 GOOS=linux go build -ldflags="-s -w" -o jonnii-ssh .
 
 # Final stage
-FROM alpine:3.21
+FROM alpine:3.25
 
 WORKDIR /app
 
