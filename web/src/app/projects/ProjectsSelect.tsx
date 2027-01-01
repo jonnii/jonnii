@@ -13,7 +13,7 @@ const barlow = Barlow_Condensed({
   style: ["normal", "italic"],
   variable: "--font-barlow",
 });
-// Only used for the five kanji numerals, so no subset to preload.
+// Only used for the kanji numerals, so no subset to preload.
 const yuji = Yuji_Syuku({ weight: "400", variable: "--font-yuji", preload: false });
 
 /** "↓↘→ + P" as one key per symbol. */
