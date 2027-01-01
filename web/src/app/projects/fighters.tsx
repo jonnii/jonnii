@@ -14,8 +14,8 @@ export interface Fighter {
 }
 
 // One character per band, read top to bottom like vertical Japanese:
-// 珈琲中毒者, "coffee addict". Past the fifth band, plain numbers.
-const KANJI = ["珈", "琲", "中", "毒", "者"];
+// 珈琲中毒患者, "coffee addiction patient". Past the sixth band, plain numbers.
+const KANJI = ["珈", "琲", "中", "毒", "患", "者"];
 export const kanjiNumeral = (i: number) => KANJI[i] ?? String(i + 1);
 
 export const FIGHTERS: Record<string, Fighter> = {
@@ -72,6 +72,17 @@ export const FIGHTERS: Record<string, Fighter> = {
       <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="5">
         <rect x="5" y="16" width="54" height="32" rx="6" />
         <path d="M15 26v12m8-12h6m-6 6h5m-5 6h6m6-12h6l-6 12h6" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    ),
+  },
+  trib: {
+    color: "#17c3b2",
+    move: "Confluence Crash",
+    input: "↓↘→↓↘→ + P",
+    icon: (
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M8 18h6a10 10 0 0 1 10 10v6a14 14 0 0 0 14 14h18" />
+        <path d="M32 8v22a10 10 0 0 0 10 10h14" />
       </svg>
     ),
   },

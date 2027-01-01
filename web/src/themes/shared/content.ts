@@ -97,6 +97,15 @@ export const PROJECTS: Project[] = [
     host: "github.io",
     kind: "npm package",
   },
+  {
+    name: "trib",
+    slug: "trib",
+    blurb: "Agent-first CI and merge queue for Git. Host it yourself.",
+    short: "CI + merge queue for agents",
+    href: "https://github.com/getstackit/trib",
+    host: "github.com",
+    kind: "Merge queue",
+  },
 ];
 
 // How long to show the "copied" confirmation after the ssh chip is clicked.

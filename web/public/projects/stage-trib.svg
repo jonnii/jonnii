@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" preserveAspectRatio="xMidYMax slice">
+  <!-- trib's stage: tributaries running down from the hills, meeting under a
+       gate, with a queue of boats waiting their turn to land. White only:
+       the page uses it as a mask. -->
+  <circle cx="1010" cy="70" r="46" fill="#fff" opacity=".55"/>
+  <g fill="#fff" opacity=".45">
+    <path d="M0 150 L90 92 L150 126 L240 60 L330 118 L400 96 L480 150 Z"/>
+    <path d="M640 150 L720 104 L790 128 L880 70 L960 112 L1040 88 L1130 120 L1200 100 V150 Z"/>
+  </g>
+  <g fill="none" stroke="#fff" stroke-linecap="round">
+    <!-- two tributaries joining the main river -->
+    <path d="M180 96 C210 150 330 170 440 190" stroke-width="16"/>
+    <path d="M880 84 C860 150 700 176 560 192" stroke-width="16"/>
+    <path d="M0 212 C200 206 380 194 500 194 S820 204 1200 214" stroke-width="30"/>
+    <!-- ripples -->
+    <g stroke-width="3" opacity=".6">
+      <path d="M60 232 h60 M260 228 h40 M640 230 h70 M900 234 h50 M1080 232 h60"/>
+    </g>
+  </g>
+  <!-- the gate where the streams meet -->
+  <g fill="#fff">
+    <rect x="462" y="108" width="14" height="96"/>
+    <rect x="566" y="108" width="14" height="96"/>
+    <path d="M436 100 Q521 86 606 100 L604 112 Q521 100 438 112 Z"/>
+    <rect x="450" y="124" width="142" height="9"/>
+    <rect x="515" y="112" width="12" height="14"/>
+  </g>
+  <!-- boats queued up the river, waiting to land -->
+  <g fill="#fff">
+    <path d="M640 196 h56 l-10 12 h-36 z"/><rect x="664" y="172" width="4" height="24"/><path d="M668 174 l16 14 h-16 z"/>
+    <path d="M740 198 h52 l-9 11 h-34 z"/><rect x="762" y="176" width="4" height="22"/><path d="M766 178 l15 13 h-15 z"/>
+    <path d="M836 201 h48 l-8 10 h-32 z"/><rect x="856" y="181" width="4" height="20"/><path d="M860 183 l13 12 h-13 z"/>
+    <path d="M926 204 h44 l-8 10 h-28 z"/><rect x="944" y="186" width="4" height="18"/><path d="M948 188 l12 11 h-12 z"/>
+  </g>
+  <!-- reeds -->
+  <g stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M30 240 q-4 -30 6 -54 M44 240 q2 -26 -6 -46 M56 240 q4 -22 12 -36"/>
+    <path d="M1150 240 q-4 -30 6 -54 M1164 240 q2 -26 -6 -46 M1176 240 q4 -22 12 -36"/>
+  </g>
+</svg>
